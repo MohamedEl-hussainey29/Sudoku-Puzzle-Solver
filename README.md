@@ -1,3 +1,5 @@
+****Sudoku-Puzzle-Solver****
+
 ***Description:***
 The project aims to create an intelligent Sudoku puzzle solver utilising two distinct algorithms: the 
 Backtracking Algorithm and the Cultural Algorithm. Sudoku is a popular number-placement puzzle in which a 
