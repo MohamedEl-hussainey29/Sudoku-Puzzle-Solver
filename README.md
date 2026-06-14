@@ -19,6 +19,7 @@ solutions (individuals) evolves using operators like selection, crossover, and m
 guides the search process by influencing how new candidates are generated.
 
 ***Project Requirements***: 
+
 **User Interaction**: The project will provide a user-friendly interface where individuals can input a Sudoku puzzle or select from pre-existing ones.
 
 **Algorithm Integration**: Both the Backtracking Algorithm and the Cultural Algorithm will be implemented and integrated into the solver. Users can choose which algorithm to employ.
