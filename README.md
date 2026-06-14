@@ -1,4 +1,5 @@
 ****Sudoku-Puzzle-Solver****
+-----------------------------
 
 ***Description:***
 The project aims to create an intelligent Sudoku puzzle solver utilising two distinct algorithms: the 
@@ -19,6 +20,8 @@ level) evolution and cultural (knowledge-based) evolution occur in tandem. In CA
 maintained: - Population Space: This is similar to conventional evolutionary algorithms, where a set of candidate 
 solutions (individuals) evolves using operators like selection, crossover, and mutation. - Belief Space: This space stores accumulated knowledge (or “culture”) from previous generations; It 
 guides the search process by influencing how new candidates are generated.
+
+---------------------------------------------------------------------------------------
 
 ***Project Requirements***: 
 
